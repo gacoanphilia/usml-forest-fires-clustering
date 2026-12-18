@@ -27,7 +27,7 @@ Hasilnya dapat membantu pengelola hutan menyusun kesiagaan dan pencegahan yang b
  
 ### Temuan Utama
  
-1. **Dua tipe kondisi.** K-Means dengan k = 2 memisahkan kejadian menjadi musim panas-kering (395 catatan, seluruhnya Juni–Oktober) dan dingin dengan bahan bakar basah (118 catatan, 96 di antaranya November–Mei).
+1. **Dua tipe kondisi.** K-Means dengan k = 2 memisahkan kejadian menjadi musim panas-kering (395 catatan, seluruhnya Juni s.d. Oktober) dan dingin dengan bahan bakar basah (118 catatan, 96 di antaranya November s.d. Mei).
 2. **Pembagian stabil.** Solusinya stabil terhadap inisialisasi (ARI 0,995) dan perubahan sampel (ARI 0,984 pada subsampel 80%). Metode Ward menghasilkan pembagian yang serupa (ARI 0,848).
 3. **Tetap muncul di seluruh taman.** Model yang dilatih pada satu wilayah taman menghasilkan pembagian yang hampir sama pada wilayah lain (ARI 0,949 s.d. 1,000).
  
