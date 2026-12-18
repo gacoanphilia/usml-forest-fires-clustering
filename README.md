@@ -87,7 +87,7 @@ usml-forest-fires-clustering/
  
 - **Alat AI:** Claude (Anthropic)
 - **Tujuan penggunaan:** membantu menyusun dan menjalankan notebook, menelusuri galat kode, serta menyunting teks laporan dan README.
-- **Bagian yang dibantu:** notebook analisis, README, dan laporan progres (docx).
+- **Bagian yang dibantu:** notebook analisis dan README.
 - **Verifikasi oleh tim:** seluruh notebook dijalankan ulang dari awal tanpa error. Angka di laporan dan README dicocokkan dengan output notebook. Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
  
 *Laporan ini disusun sebagai pemenuhan final project mata kuliah Unsupervised Machine Learning (S-1 Sains Data, Semester Gasal 2026/2027).*
