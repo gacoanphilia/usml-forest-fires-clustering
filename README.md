@@ -62,7 +62,7 @@ git clone https://github.com/gacoanphilia/usml-forest-fires-clustering.git
 cd usml-forest-fires-clustering
 ```
  
-2. **Buat virtual environment dan install dependensi** (Python 3.9 atau lebih baru):
+2. **Buat virtual environment dan install dependensi** (Python 3.12, versi yang dipakai saat analisis):
 ```bash
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
