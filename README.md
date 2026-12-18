@@ -6,7 +6,7 @@
  
 **Dosen Pengampu**:
 1. Shofi Andari, S.Stat., M.Si., Ph.D.
-2. Dr. Santi Wulan Purnami, S.Si, M.Si
+2. Dr. Santi Wulan Purnami, S.Si., M.Si.
  
 **Anggota Kelompok**
  
