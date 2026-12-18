@@ -69,7 +69,6 @@ Notebook membaca data dari `data/forestfires.csv`. Jalankan dari folder root rep
 usml-forest-fires-clustering/
 ├── README.md                 # file ini
 ├── LICENSE                   # MIT, untuk kode dan notebook
-├── infografis.pdf            # infografis hasil analisis (satu halaman portrait)
 ├── requirements.txt          # daftar package Python yang digunakan
 ├── .gitignore
 ├── data/
