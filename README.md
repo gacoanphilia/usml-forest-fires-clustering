@@ -16,7 +16,7 @@
 | 2 | Dewa Putra Yuda | 5052241012 | Analisis Notebook: Evaluasi & Repositori |
 | 3 | George Eldzen Edison | 5052241024 | Persiapan Data & Perbandingan Pendekatan |
 | 4 | Riska Karina Tarigan | 5052241028 | Analisis Rekomendasi & Inisiasi Infografis |
-
+ 
 ## Tujuan Proyek
  
 Proyek ini mengelompokkan kejadian kebakaran hutan di Taman Nasional Montesinho (Portugal) berdasarkan kondisi meteorologi dan indeks kekeringan bahan bakar saat kejadian. Pertanyaan analisisnya: tipe kondisi lingkungan apa saja yang muncul saat kebakaran terjadi?
@@ -34,7 +34,7 @@ Hasilnya dapat membantu pengelola hutan menyusun kesiagaan dan pencegahan yang b
 - **Dataset:** Forest Fires, UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/162/forest+fires
 - **Sitasi:** P. Cortez and A. Morais. A Data Mining Approach to Predict Forest Fires using Meteorological Data. In J. Neves, M. F. Santos and J. Machado Eds., New Trends in Artificial Intelligence, Proceedings of the 13th EPIA 2007, Guimaraes, Portugal, pp. 512 s.d. 523, 2007.
 - **Berkas:** `data/forestfires.csv` (517 baris) dan `data/forestfires.names` (deskripsi atribut dari UCI). Dataset dipakai sesuai ketentuan UCI, yaitu untuk riset dengan mencantumkan sitasi di atas.
-
+ 
 ## Kesesuaian Dataset
  
 Dataset dipilih berdasarkan ketentuan tugas berikut:
@@ -68,12 +68,13 @@ python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+`requirements.txt` sudah memuat Jupyter Notebook, sehingga perintah di langkah 3 langsung bisa dipakai.
  
 3. **Buka dan jalankan notebook** dari atas ke bawah:
 ```bash
 jupyter notebook notebooks/forest_fires_clustering.ipynb
 ```
-Notebook membaca data dari `data/forestfires.csv`. Jalankan dari folder root repositori maupun dari folder `notebooks/`, keduanya didukung.
+Notebook membaca data dari `data/forestfires.csv`. Notebook bisa dijalankan dari folder root repositori maupun dari folder `notebooks/`. Sel terakhir menyimpan grafik bukti untuk infografis sebagai `bukti_infografis.png` di folder tempat notebook dijalankan.
  
 ## Struktur Direktori
  
@@ -98,8 +99,8 @@ usml-forest-fires-clustering/
 ## Deklarasi Penggunaan AI
  
 - **Alat AI:** Claude (Anthropic)
-- **Tujuan penggunaan:** membantu menyusun dan menjalankan notebook, menelusuri galat kode, serta menyunting teks laporan dan README.
+- **Tujuan penggunaan:** membantu menyusun dan menjalankan notebook, menelusuri galat kode, dan menyunting teks README.
 - **Bagian yang dibantu:** notebook analisis dan README.
-- **Verifikasi oleh tim:** seluruh notebook dijalankan ulang dari awal tanpa error. Angka di laporan dan README dicocokkan dengan output notebook. Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
+- **Verifikasi oleh tim:** seluruh notebook dijalankan ulang dari awal tanpa error. Angka di infografis dan README dicocokkan dengan output notebook. Tim bertanggung jawab atas seluruh kode, analisis, visualisasi, dan kesimpulan yang dikumpulkan.
  
-*Laporan ini disusun sebagai pemenuhan final project mata kuliah Unsupervised Machine Learning (S-1 Sains Data, Semester Gasal 2026/2027).*
+*Repositori ini disusun sebagai pemenuhan final project mata kuliah Unsupervised Machine Learning (S-1 Sains Data, Semester Gasal 2026/2027).*
