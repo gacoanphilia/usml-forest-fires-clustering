@@ -8,7 +8,7 @@
 1. Shofi Andari, S.Stat., M.Si., Ph.D.
 2. Dr. Santi Wulan Purnami, S.Si., M.Si.
  
-**Anggota Kelompok**
+**Anggota Kelompok 13**
  
 | No | Nama | NRP | Kontribusi |
 |----|------|-----|------------|
